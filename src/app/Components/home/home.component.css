@@ -1,0 +1,54 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg) !important;
+}
+
+.card {
+  margin: 20px;
+}
+
+.lgbutton {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.lgbutton:hover {
+  background-color: #3a409c;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(78, 84, 200, 0.3);
+}
+.smbutton {
+  background-color: var(--secondary);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 12px 30px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.smbutton:hover {
+  background-color: #ff5252;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255, 107, 107, 0.3);
+}
+
+.carousel-caption {
+  position: absolute;
+  top: 22%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.centered-heading {
+  font-size: 75px;
+  color: rgb(100, 100, 100);
+  font-weight: 900;
+  font-family: "Inter", sans-serif;
+}

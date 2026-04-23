@@ -1,0 +1,139 @@
+
+<!-- IMPORTANT NOTE: ALL IMAGES USED IN THIS PROJECT ARE CREATED BY AI -->
+
+<!-- Main Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-3">Share Your Feedback</h1>
+                    <p class="lead mb-4">Your opinion helps us improve future events and create better experiences for everyone.</p>
+                    <p class="text-muted">We appreciate you taking the time to provide valuable feedback.</p>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/2b3ff902-5274-4b7f-833d-5aa10860288d.png" alt="Students providing feedback at a college event with smiley faces and comment cards" class="img-fluid rounded-3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center section-title mb-5">Event Feedback Form</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="feedback-card">
+                        <form id="feedbackForm">
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label for="eventName" class="form-label">Event Name</label>
+                                    <input type="text" class="form-control" id="eventName" placeholder="Enter event name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="eventDate" class="form-label">Event Date</label>
+                                    <input type="date" class="form-control" id="eventDate" required>
+                                </div>
+                            </div>
+                            
+                            <div class="row mb-4">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Your Name</label>
+                                    <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" placeholder="Enter your email address" required>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">How would you rate this event overall?</label>
+                                <div class="rating">
+                                    <input type="radio" id="star1" name="rating" value="1">
+                                    <label for="star1">1</label>
+                                    <input type="radio" id="star2" name="rating" value="2">
+                                    <label for="star2">2</label>
+                                    <input type="radio" id="star3" name="rating" value="3">
+                                    <label for="star3">3</label>
+                                    <input type="radio" id="star4" name="rating" value="4">
+                                    <label for="star4">4</label>
+                                    <input type="radio" id="star5" name="rating" value="5" checked>
+                                    <label for="star5">5</label>
+                                </div>
+                                <div class="d-flex justify-content-between mt-1">
+                                    <small class="text-muted">Poor</small>
+                                    <small class="text-muted">Excellent</small>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">Which aspects of the event did you enjoy most?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="speakers" name="enjoyed" value="speakers">
+                                    <label class="form-check-label" for="speakers">Speakers/Presentations</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="networking" name="enjoyed" value="networking">
+                                    <label class="form-check-label" for="networking">Networking Opportunities</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="content" name="enjoyed" value="content">
+                                    <label class="form-check-label" for="content">Content Quality</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="organization" name="enjoyed" value="organization">
+                                    <label class="form-check-label" for="organization">Organization</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="venue" name="enjoyed" value="venue">
+                                    <label class="form-check-label" for="venue">Venue</label>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="improvements" class="form-label">What could we improve for future events?</label>
+                                <textarea class="form-control" id="improvements" rows="3" placeholder="Please share your suggestions..."></textarea>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="comments" class="form-label">Additional Comments</label>
+                                <textarea class="form-control" id="comments" rows="4" placeholder="Any other feedback you'd like to share..."></textarea>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label">Would you recommend this event to others?</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="recommend" id="recommendYes" value="yes" checked>
+                                    <label class="form-check-label" for="recommendYes">Yes</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="recommend" id="recommendMaybe" value="maybe">
+                                    <label class="form-check-label" for="recommendMaybe">Maybe</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="recommend" id="recommendNo" value="no">
+                                    <label class="form-check-label" for="recommendNo">No</label>
+                                </div>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary px-5">Submit Feedback</button>
+                            </div>
+                        </form>
+                        
+                        <div class="thank-you" id="thankYou">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>Thank You for Your Feedback!</h3>
+                            <p class="lead">We appreciate you taking the time to share your thoughts with us.</p>
+                            <p>Your feedback helps us improve future events and create better experiences for everyone.</p>
+                            <button class="btn btn-secondary mt-3" onclick="resetForm()">Submit Another Response</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   

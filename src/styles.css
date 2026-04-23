@@ -1,0 +1,20 @@
+app-root {
+  display: block;
+  min-height: 100vh;
+  background-color: #e3f2fd;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+:root {
+  --primary: #00317b;
+  --secondary: #a50000;
+  --accent: #43cea2;
+  --light: #f8f9fa;
+  --dark: #343a40;
+}
+.carousel-item img {
+  height: 600px;
+  width: 95vw;
+  object-fit: cover;
+}

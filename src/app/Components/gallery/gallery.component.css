@@ -1,0 +1,123 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: var(--dark);
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.page-header {
+  text-align: center;
+  margin: 2rem 0 3rem;
+}
+
+.page-title {
+  font-weight: 800;
+  color: var(--primary);
+  position: relative;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.page-title::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 5px;
+  background: var(--primary);
+  border-radius: 3px;
+}
+
+.subtitle {
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.event-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  height: 100%;
+  margin-bottom: 2rem;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.event-img {
+  height: 180px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.event-content {
+  padding: 1.5rem;
+}
+
+.event-title {
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.event-date {
+  color: var(--secondary);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.event-desc {
+  color: #555;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.event-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eee;
+}
+
+.event-location {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+.event-location i {
+  margin-right: 5px;
+  color: var(--primary);
+}
+
+.btn-sm {
+  padding: 0.35rem 1rem;
+  font-size: 0.7rem;
+  border-radius: 20px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  transition: all 0.3s;
+}
+
+.btn-sm:hover {
+  background: #3a409c;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .event-card {
+    margin-bottom: 1.5rem;
+  }
+}

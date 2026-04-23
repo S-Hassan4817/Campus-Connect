@@ -1,0 +1,73 @@
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+/* NAVBAR CSS STARTED */
+.navbar-custom {
+  background-color: #01255b;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding-bottom: 1%;
+}
+
+.nav-bar {
+  width: 100%;
+}
+
+.navbar-brand {
+  color: #c7c6d8fd !important;
+}
+.nav-link {
+  color: #ffffff !important;
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #778a9e !important;
+}
+.nav-item.active .nav-link {
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.search {
+  display: inline-block;
+  position: relative;
+
+  margin-left: 25%;
+}
+
+.search input[type="text"] {
+  margin-top: 3px;
+  width: 300px;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.search button[type="submit"] {
+  margin-top: 3px;
+  background-color: #4e99e9;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: 0;
+  right: 0;
+  transition: 0.9s ease;
+}
+
+.search button[type="submit"]:hover {
+  transform: scale(1.1);
+  color: rgb(255, 255, 255);
+  background-color: blue;
+}
+/* NAVBAR CSS ENDED */
